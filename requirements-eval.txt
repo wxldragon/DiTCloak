@@ -1,0 +1,13 @@
+# Evaluation dependencies for eval/eval_generated_defense_effect.py
+# (FSS: RetinaFace + ArcFace, SER-FQA: MTCNN + SER-FIQ, IMS-CLIP: ViT-B/32, IMS-VGG: VGG-Face)
+deepface==0.0.100
+retina-face==0.0.18
+mtcnn==1.0.0
+tensorflow==2.21.0
+tf-keras==2.21.0
+mxnet==1.9.1
+graphviz==0.8.4
+scikit-learn==1.7.2
+scikit-image==0.25.2
+gdown>=5.0.0
+git+https://github.com/openai/CLIP.git
