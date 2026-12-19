@@ -1,4 +1,4 @@
-# [ICLR'27]DiTCloak: Protecting Facial Privacy Against Personalized Text-to-Image Diffusion Transformers via Unlearnable Examples
+# 【ICLR'27】 DiTCloak: Protecting Facial Privacy Against Personalized Text-to-Image Diffusion Transformers via Unlearnable Examples
 
  
  
