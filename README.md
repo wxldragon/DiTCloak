@@ -19,7 +19,7 @@ DiTCloak-release/
 │   └── perturb.py                             # DiTCloak alternating surrogate + PGD protection
 ├── lora/
 │   ├── train_dreambooth_lora.py               # PixArt-α DreamBooth LoRA training
-│   └── infer_lora.py                          # Deterministic 15-image inference ("a photo of sks person")
+│   └── infer_lora.py                          # Image inference ("a photo of sks person")
 ├── eval/
 │   └── eval_generated_defense_effect.py       # 4-metric evaluator (FSS, SER-FQA, IMS-CLIP, IMS-VGG)
 ├── scripts/
